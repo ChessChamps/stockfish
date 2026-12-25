@@ -1,0 +1,5 @@
+# Preserve byte-for-byte copies of the release inputs on every OS.
+* -text
+*.zip binary
+*.nnue binary
+fetch-net.sh text eol=lf

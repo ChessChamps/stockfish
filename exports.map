@@ -1,0 +1,13 @@
+{
+  global:
+    cpp_init_stockfish;
+    cpp_init_custom_stockfish;
+    cpp_call_move;
+    cpp_promotion_move;
+    cpp_enpassant_move;
+    cpp_castle_move;
+    cpp_undo_move;
+    cpp_search_move;
+    cpp_release_stockfish;
+  local: *;
+};
